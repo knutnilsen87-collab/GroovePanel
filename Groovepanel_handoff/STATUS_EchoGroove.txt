@@ -1,0 +1,23 @@
+﻿Status / kontekst (fra Echo):
+
+- Prosjekt: GroovePanel / GroovePanelFX (JUCE + CMake)
+
+- Denne pakken inneholder:
+    * All kildekode i plugin\ (Source, Bench, osv.),
+    * plugin\CMakeLists.txt + CMakePresets.json + prosjektfiler,
+    * Eventuelle docs/cmake/tools på toppnivå,
+    * plugin\build-logs med detaljerte MSBuild-/CMake-feil,
+    * (ev.) build-metadata\CMakeCache.txt fra build-vs2022-x64.
+
+- Bevisst utelatt:
+    * build-vs2022-x64 og andre build-kataloger,
+    * CMakeCache/CMakeFiles-trær i selve build-mappene,
+    * .obj/.pdb/.exe/.dll og andre kompilerte artefakter,
+    * IDE-mapper (.vs, .idea, .vscode, x64/Debug/Release).
+
+- For å bygge videre:
+    1) Lag ny build-mappe (f.eks. plugin\build-vs2022-x64).
+    2) Kjør CMake-konfig (preset msvc-x64 eller tilsvarende).
+    3) Bygg GroovePanel / GroovePanelFX med: cmake --build ...
+    4) groove_bench er ikke kritisk for selve plugin-GUI, kan fikses senere.
+

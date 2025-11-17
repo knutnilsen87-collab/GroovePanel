@@ -1,0 +1,8 @@
+[13:59:57] === Starter HARD fix av browseForFileToSave ===
+[14:00:03] Backup av AppEditor.cpp -> F:\Groovepanel\plugin\backup_hard_kill_browse_20251115_135957
+[14:00:03] Fant minst én linje med browseForFileToSave – kommenterer den bort.
+[14:00:03] Fant ingen fc.getResult() – ingen erstatning gjort.
+[14:00:03] AppEditor.cpp skrevet tilbake.
+[14:00:03] === Ferdig. Bygg på nytt: ===
+[14:00:04] cd F:\Groovepanel\plugin
+[14:00:04] cmake --build --preset msvc-x64 --config Release --target GroovePanelFX_VST3

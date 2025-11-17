@@ -1,0 +1,6 @@
+[13:47:24] === Starter FileChooser-fix (fjerne browseForFileToSave) ===
+[13:47:25] Backup av AppEditor.cpp -> F:\Groovepanel\plugin\backup_filechooser_20251115_134724
+[13:47:25] Fant ikke forventet FileChooser-blokk – ingen endring gjort.
+[13:47:25] === Ferdig. Bygg på nytt: ===
+[13:47:25] cd F:\Groovepanel\plugin
+[13:47:25] cmake --build --preset msvc-x64 --config Release --target GroovePanelFX_VST3

@@ -1,0 +1,11 @@
+[03:36:45] Root: F:\Groovepanel\plugin
+[03:36:51] Loggfil: F:\Groovepanel\plugin\patch_logs\fix_create_feel_20251116_033645.txt
+[03:36:51] Backup av CreateEditor.cpp -> F:\Groovepanel\plugin\Source\CreateEditor.cpp.bak_20251116_033645
+[03:36:52] ✔ Skrev ny CreateEditor.cpp (uten 'compat/JuceCompat.h')
+[03:36:52] Backup av FeelEngine.h -> F:\Groovepanel\plugin\Source\FeelEngine.h.bak_20251116_033645
+[03:36:52] ✔ Patcha FeelEngine.h (fikset #include \
+[03:36:53] Kjører: cmake --preset msvc-x64
+[03:37:06] cmake configure exit code: 0
+[03:37:06] Kjører: cmake --build --preset msvc-x64 --config Release --target GroovePanelFX_VST3
+[03:37:14] Build exit code: 1
+[03:37:14] ❌ BUILD FEILET med kode 1

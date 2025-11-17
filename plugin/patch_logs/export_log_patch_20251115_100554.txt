@@ -1,0 +1,6 @@
+[10:05:54] === Starter enkel exportAllMidi-loggpatch ===
+[10:06:01] Backup av AppEditor.cpp -> F:\Groovepanel\plugin\backup_exportlog_20251115_100554
+[10:06:01] Fant kall til TimelineMidiRenderer::renderToMidiFile – legger inn DBG-logg...
+[10:06:01] === Ferdig. Bygg på nytt: ===
+[10:06:01] cd F:\Groovepanel\plugin
+[10:06:01] cmake --build --preset msvc-x64 --config Release --target GroovePanelFX_VST3

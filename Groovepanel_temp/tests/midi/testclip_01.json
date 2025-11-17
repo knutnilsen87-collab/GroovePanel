@@ -1,0 +1,11 @@
+{ "name": "deep_house_pocket", "bpm": 122,
+  "notes": [
+    {"pitch":36,"startBeats":0,"durBeats":0.5,"velocity":110},
+    {"pitch":36,"startBeats":1,"durBeats":0.5,"velocity":108},
+    {"pitch":36,"startBeats":2,"durBeats":0.5,"velocity":112},
+    {"pitch":36,"startBeats":3,"durBeats":0.5,"velocity":109},
+    {"pitch":48,"startBeats":0,"durBeats":4,"velocity":90},
+    {"pitch":52,"startBeats":0,"durBeats":4,"velocity":80},
+    {"pitch":55,"startBeats":0,"durBeats":4,"velocity":78}
+  ]
+}

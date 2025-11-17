@@ -1,0 +1,7 @@
+[01:41:01] Starter full regenerering av DockPanelsView...
+[01:41:01] Backup: F:\Groovepanel\plugin\Source\ui\DockPanelsView.h.bak_20251116_014100
+[01:41:02] Backup: F:\Groovepanel\plugin\Source\ui\DockPanelsView.cpp.bak_20251116_014100
+[01:41:02] Skrev DockPanelsView.h
+[01:41:03] Skrev DockPanelsView.cpp
+[01:41:03] Kjører CMake build...
+[01:41:04] BUILD FAILED med kode 1

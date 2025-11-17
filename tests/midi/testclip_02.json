@@ -1,0 +1,10 @@
+{ "name": "tech_house_sync", "bpm": 126,
+  "notes": [
+    {"pitch":36,"startBeats":0,"durBeats":0.5,"velocity":115},
+    {"pitch":36,"startBeats":1.75,"durBeats":0.25,"velocity":118},
+    {"pitch":36,"startBeats":2.5,"durBeats":0.5,"velocity":116},
+    {"pitch":36,"startBeats":3.25,"durBeats":0.25,"velocity":117},
+    {"pitch":50,"startBeats":0,"durBeats":2,"velocity":84},
+    {"pitch":53,"startBeats":2,"durBeats":2,"velocity":84}
+  ]
+}

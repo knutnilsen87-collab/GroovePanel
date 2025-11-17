@@ -1,0 +1,46 @@
+﻿@use "sass:map";
+
+:root[data-theme="echo-dark"] { @import "./theme.css"; }
+
+// Gradients
+@mixin eg-gradient-primary {
+  background: linear-gradient(135deg, var(--color-primary) 0%, var(--color-secondary) 100%);
+}
+
+// Focus ring (WCAG AA)
+@mixin eg-focus {
+  outline: none;
+  box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.15), 0 0 0 4px var(--color-secondary);
+  transition: box-shadow var(--duration-fast) var(--easing-standard);
+}
+
+// Elevation
+@mixin eg-elev($level: 1) {
+  @if $level == 1 { box-shadow: var(--shadow-elev-1); }
+  @else if $level == 2 { box-shadow: var(--shadow-elev-2); }
+}
+
+// Button styles
+.eg-btn {
+  @include eg-gradient-primary;
+  border-radius: var(--radius-md);
+  border: 1px solid var(--color-border-strong);
+  color: var(--color-text-primary);
+  padding: var(--space-3) var(--space-4);
+  font-family: var(--font-family-primary);
+  font-weight: var(--font-weight-medium);
+  transition: transform var(--duration-fast) var(--easing-standard), filter var(--duration-fast) var(--easing-standard);
+  &:hover { filter: brightness(1.1); }
+  &:active { transform: translateY(1px); }
+  &:focus-visible { @include eg-focus; }
+}
+
+// Panels
+.eg-panel {
+  background: linear-gradient(180deg, var(--color-bg-panel-start) 0%, var(--color-bg-panel-end) 100%);
+  border: 1px solid var(--color-border-subtle);
+  border-radius: var(--radius-lg);
+}
+
+// Wave glow utility
+.eg-glow { box-shadow: var(--shadow-glow-primary); }

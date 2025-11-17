@@ -1,0 +1,27 @@
+[10:17:30] === Starter HARD fix av FeelEngine.h ===
+[10:17:31] Header: F:\Groovepanel\plugin\Source\FeelEngine.h
+[10:17:31] Backup laget: F:\Groovepanel\plugin\Source\FeelEngine.h.bak_20251116_101730
+[10:17:31] ⚠ Fant ingen eksakt '#include "' – skriver første 20 linjer til logg for debugging.
+LINE: #pragma once
+LINE: 
+LINE: 
+LINE: #include "compat/JuceCompat.h"types.hpp""
+LINE: 
+LINE: 
+LINE: #include <vector>
+LINE: 
+LINE: 
+LINE: class FeelEngine {
+LINE: 
+LINE: 
+LINE: public:
+LINE: 
+LINE: 
+LINE:     void set(const GrooveParams& g){ g_ = g; }
+LINE: 
+LINE: 
+LINE:     void processClip(std::vector<NoteEvent>& notes, double bpm);
+LINE: 
+[10:17:35] Kjører: cmake --build --preset msvc-x64 --config Release --target GroovePanelFX_VST3
+[10:17:40] Build exit code: 1
+[10:17:40] ❌ BUILD FEILET med kode 1

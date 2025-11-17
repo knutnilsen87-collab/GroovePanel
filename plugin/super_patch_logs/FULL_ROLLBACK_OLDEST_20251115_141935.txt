@@ -1,0 +1,19 @@
+[14:19:35] === Groove Panel FULL ROLLBACK (eldste backup_*) startet ===
+[14:19:36] Prosjekt-root: F:\Groovepanel
+[14:19:36] Plugin-root:   F:\Groovepanel\plugin
+[14:19:36] 
+[14:19:36] FANT INGEN backup_* mapper i F:\Groovepanel – kan ikke rulle tilbake.
+[14:19:36] Fant følgende backup-mapper (eldst -> nyest):
+[14:19:36] 
+[14:19:36] Bruker ELDSTE backup-mappe: 
+[14:19:37] 
+[14:19:37] Tar sikkerhetskopi av nåværende .cpp/.h til: F:\Groovepanel\backup_PRE_FULLROLLBACK_20251115_141935
+[14:19:39] Sikkerhetskopi av nåværende filer fullført.
+[14:19:39] 
+[14:19:39] Ingen .cpp/.h i  – ingenting å restore.
+[14:19:39] Restorer filer fra eldste backup:
+[14:19:39] 
+[14:19:39] Rollback fra eldste backup fullført.
+[14:19:39] Nå kan du forsøke å bygge på nytt:
+[14:19:39]   cd F:\Groovepanel\plugin
+[14:19:39]   cmake --build --preset msvc-x64 --config Release --target GroovePanelFX_VST3

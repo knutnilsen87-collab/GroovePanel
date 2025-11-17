@@ -1,0 +1,27 @@
+[01:48:41] Starter CMake fix...
+[01:48:41] CMakeLists: F:\Groovepanel\plugin\CMakeLists.txt
+[01:48:42] Backup lagret: F:\Groovepanel\plugin\CMakeLists.txt.bak_20251116_014841
+[01:48:42] ➕ Legger inn DockPanelsView.cpp i add_library(...)
+[01:48:42] ✔ DockPanelsView.cpp lagt til i CMakeLists.txt
+[01:48:42] ➕ Legger inn DockPanelsView.h i add_library(...)
+[01:48:42] Kjører CMake re-config...
+-- Selecting Windows SDK version 10.0.26100.0 to target Windows 10.0.26200.
+-- Configuring juceaide
+-- Building juceaide
+-- Exporting juceaide
+-- Testing juceaide
+-- Finished setting up juceaide
+-- Configuring done (10.5s)
+-- Generating done (4.6s)
+-- Build files have been written to: F:/Groovepanel/plugin/build-vs2022-x64
+[01:48:58] Bygger prosjekt...
+MSBuild version 17.14.23+b0019275e for .NET Framework
+
+  Checking File Globs
+  GroovePanelFX_rc_lib.vcxproj -> F:\Groovepanel\plugin\build-vs2022-x64\GroovePanelFX_rc_lib.dir\Release\GroovePanelFX_rc_lib.lib
+  GroovePanelFX.vcxproj -> F:\Groovepanel\plugin\build-vs2022-x64\GroovePanelFX_artefacts\Release\Groove Panel_SharedCode.lib
+  GroovePanelFX_vst3_helper.vcxproj -> F:\Groovepanel\plugin\build-vs2022-x64\Release\GroovePanelFX_vst3_helper.exe
+     Creating library F:/Groovepanel/plugin/build-vs2022-x64/GroovePanelFX_artefacts/Release/VST3/Groove Panel.lib and object F:/Groovepanel/plugin/build-vs2022-x64/GroovePanelFX_artefacts/Release/VST3/Groove Panel.exp
+Groove Panel_SharedCode.lib(AppEditor.obj) : error LNK2019: unresolved external symbol "public: __cdecl DockPanelsView::DockPanelsView(void)" (??0DockPanelsView@@QEAA@XZ) referenced in function "public: __cdecl AppEditor::AppEditor(class AppProcessor &)" (??0AppEditor@@QEAA@AEAVAppProcessor@@@Z) [F:\Groovepanel\plugin\build-vs2022-x64\GroovePanelFX_VST3.vcxproj]
+Groove Panel_SharedCode.lib(AppEditor.obj) : error LNK2019: unresolved external symbol "public: virtual __cdecl DockPanelsView::~DockPanelsView(void)" (??1DockPanelsView@@UEAA@XZ) referenced in function "int `public: __cdecl AppEditor::AppEditor(class AppProcessor &)'::`1'::dtor$3" (?dtor$3@?0???0AppEditor@@QEAA@AEAVAppProcessor@@@Z@4HA) [F:\Groovepanel\plugin\build-vs2022-x64\GroovePanelFX_VST3.vcxproj]
+F:\Groovepanel\plugin\build-vs2022-x64\GroovePanelFX_artefacts\Release\VST3\Groove Panel.vst3\Contents\x86_64-win\Groove Panel.vst3 : fatal error LNK1120: 2 unresolved externals [F:\Groovepanel\plugin\build-vs2022-x64\GroovePanelFX_VST3.vcxproj]

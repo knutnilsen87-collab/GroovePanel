@@ -1,0 +1,11 @@
+[02:54:27] === Starter patch ===
+[02:54:27] Root: F:\Groovepanel\plugin
+[02:54:27] Loggfil: F:\Groovepanel\plugin\patch_logs\fix_create_feel_inline_20251116_025427.txt
+[02:54:28] Backup: F:\Groovepanel\plugin\Source\CreateEditor.cpp -> F:\Groovepanel\plugin\Source\CreateEditor.cpp.bak_20251116_025427
+[02:54:28] Backup: F:\Groovepanel\plugin\Source\FeelEngine.h -> F:\Groovepanel\plugin\Source\FeelEngine.h.bak_20251116_025427
+[02:54:28] => Ny CreateEditor.cpp skrevet.
+[02:54:28] => FeelEngine.h: fjernet tom #include
+[02:54:29] Kjører CMake configure...
+[02:54:40] CMake configure OK.
+[02:54:41] Kjører build...
+[02:54:45] BUILD FEILET med kode 1

@@ -1,0 +1,16 @@
+# Build & IDE
+/build/
+/bin/
+/out/
+/dist/
+/.vscode/
+/.idea/
+/node_modules/
+/CMakeBuild*
+*.user
+*.opendb
+*.suo
+*.VC.db
+# OS
+.DS_Store
+Thumbs.db

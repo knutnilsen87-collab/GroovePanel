@@ -1,0 +1,84 @@
+﻿{
+  "$schema": "https://tokens.studio/schemas/1.0.0",
+  "meta": {"name": "EchoGroove Tokens", "version": "1.0.0"},
+  "color": {
+    "primary": {"value": "#FF6A1A", "type": "color", "comment": "Neon orange  primary action/focus"},
+    "secondary": {"value": "#B100FF", "type": "color", "comment": "Deep magenta  secondary/hover"},
+    "accent.wave": {"value": "#C845F5", "type": "color", "comment": "Wave/visualizer glow"},
+    "bg.base": {"value": "#0B061A", "type": "color", "comment": "App background"},
+    "bg.panel.start": {"value": "#2D0B42", "type": "color"},
+    "bg.panel.end": {"value": "#19072E", "type": "color"},
+    "text.primary": {"value": "#F5F5F5", "type": "color"},
+    "text.muted": {"value": "#A6A3B0", "type": "color"},
+    "border.subtle": {"value": "#FFFFFF0D", "type": "color"},
+    "border.strong": {"value": "#FFFFFF29", "type": "color"},
+    "state.success": {"value": "#2FE58A", "type": "color"},
+    "state.warning": {"value": "#FFC857", "type": "color"},
+    "state.error": {"value": "#FF3B30", "type": "color"},
+    "overlay.scrim": {"value": "#000000B3", "type": "color"}
+  },
+  "opacity": {
+    "emphasis.high": {"value": "0.92", "type": "opacity"},
+    "emphasis.med": {"value": "0.72", "type": "opacity"},
+    "emphasis.low": {"value": "0.56", "type": "opacity"},
+    "disabled": {"value": "0.38", "type": "opacity"}
+  },
+  "radius": {
+    "xs": {"value": "6px", "type": "borderRadius"},
+    "sm": {"value": "8px", "type": "borderRadius"},
+    "md": {"value": "12px", "type": "borderRadius"},
+    "lg": {"value": "16px", "type": "borderRadius"},
+    "pill": {"value": "999px", "type": "borderRadius"}
+  },
+  "space": {
+    "0": {"value": "0px", "type": "spacing"},
+    "1": {"value": "4px", "type": "spacing"},
+    "2": {"value": "8px", "type": "spacing"},
+    "3": {"value": "12px", "type": "spacing"},
+    "4": {"value": "16px", "type": "spacing"},
+    "5": {"value": "24px", "type": "spacing"},
+    "6": {"value": "32px", "type": "spacing"},
+    "8": {"value": "48px", "type": "spacing"}
+  },
+  "font": {
+    "family.primary": {"value": "Inter, Roboto, system-ui, -apple-system, 'Segoe UI', Arial, sans-serif", "type": "fontFamilies"},
+    "size.xs": {"value": "12px", "type": "fontSizes"},
+    "size.sm": {"value": "14px", "type": "fontSizes"},
+    "size.md": {"value": "16px", "type": "fontSizes"},
+    "size.lg": {"value": "20px", "type": "fontSizes"},
+    "size.xl": {"value": "24px", "type": "fontSizes"},
+    "weight.regular": {"value": "400", "type": "fontWeights"},
+    "weight.medium": {"value": "500", "type": "fontWeights"},
+    "weight.bold": {"value": "700", "type": "fontWeights"},
+    "lineheight.tight": {"value": "110%", "type": "lineHeights"},
+    "lineheight.normal": {"value": "140%", "type": "lineHeights"}
+  },
+  "motion": {
+    "easing.standard": {"value": "cubic-bezier(0.2, 0.0, 0.2, 1)", "type": "cubicBezier"},
+    "duration.fast": {"value": "150ms", "type": "duration"},
+    "duration.normal": {"value": "300ms", "type": "duration"},
+    "duration.slow": {"value": "450ms", "type": "duration"}
+  },
+  "shadow": {
+    "elev.1": {"value": "0px 1px 2px #00000080", "type": "boxShadow"},
+    "elev.2": {"value": "0px 8px 24px #00000080", "type": "boxShadow"},
+    "glow.primary": {"value": "0 0 24px #B100FF", "type": "boxShadow"},
+    "glow.orange": {"value": "0 0 20px #FF6A1A", "type": "boxShadow"}
+  },
+  "z": {
+    "modal": {"value": "1400", "type": "other"},
+    "popover": {"value": "1200", "type": "other"},
+    "tooltip": {"value": "1600", "type": "other"}
+  },
+  "grid": {
+    "column": {"value": "8px", "type": "other"},
+    "gutter": {"value": "16px", "type": "other"}
+  },
+  "viz": {
+    "seq.1": {"value": "#FF6A1A", "type": "color"},
+    "seq.2": {"value": "#B100FF", "type": "color"},
+    "seq.3": {"value": "#C845F5", "type": "color"},
+    "seq.4": {"value": "#FF9559", "type": "color"},
+    "seq.5": {"value": "#8A3DFF", "type": "color"}
+  }
+}

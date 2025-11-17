@@ -1,0 +1,8 @@
+[01:31:00] Starter inline patch av DockPanelsView...
+[01:31:06] Backup -> F:\Groovepanel\plugin\Source\ui\DockPanelsView.h.bak_20251116_013100
+[01:31:06] Backup -> F:\Groovepanel\plugin\Source\ui\DockPanelsView.cpp.bak_20251116_013100
+[01:31:07] Skrev DockPanelsView.h
+[01:31:07] Skrev DockPanelsView.cpp
+[01:31:07] Kjører bygg...
+[01:31:07] Kommando: cmake --build --preset msvc-x64 --config Release --target GroovePanelFX_VST3
+[01:31:08] BUILD FAILED med kode 1

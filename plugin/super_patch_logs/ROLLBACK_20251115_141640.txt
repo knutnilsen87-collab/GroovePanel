@@ -1,0 +1,8 @@
+[14:16:41] === Groove Panel rollback script startet ===
+[14:16:41] Plugin-root: F:\Groovepanel\plugin
+[14:16:41] FANT INGEN backup_* mapper i F:\Groovepanel – kan ikke rulle tilbake.
+[14:16:41] Bruker siste backup-mappe: 
+[14:16:42] Ingen .cpp/.h i backup-mappa – ingenting å restore.
+[14:16:42] Rollback ferdig. Prøv å bygge igjen:
+[14:16:42] cd F:\Groovepanel\plugin
+[14:16:42] cmake --build --preset msvc-x64 --config Release --target GroovePanelFX_VST3

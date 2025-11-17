@@ -1,0 +1,2 @@
+:root{ --bg:#0B061A; --fg:#F5F5F5; --radius-xl:16px; }
+body{ background:var(--bg); color:var(--fg); font-family: Inter, system-ui, sans-serif; }

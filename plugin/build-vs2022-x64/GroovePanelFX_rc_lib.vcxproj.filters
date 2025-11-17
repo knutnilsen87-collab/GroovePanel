@@ -1,0 +1,22 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="17.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <CustomBuild Include="F:\Groovepanel\plugin\build-vs2022-x64\CMakeFiles\e18b4bd1c276d8a9ca902d397fb0824b\GroovePanelFX_resources.rc.rule">
+      <Filter>CMake Rules</Filter>
+    </CustomBuild>
+    <CustomBuild Include="F:\Groovepanel\plugin\CMakeLists.txt" />
+  </ItemGroup>
+  <ItemGroup>
+    <ResourceCompile Include="F:\Groovepanel\plugin\build-vs2022-x64\GroovePanelFX_artefacts\JuceLibraryCode\GroovePanelFX_resources.rc">
+      <Filter>Source Files</Filter>
+    </ResourceCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <Filter Include="CMake Rules">
+      <UniqueIdentifier>{CF30075E-176B-3084-AA27-946DCC5F3ED2}</UniqueIdentifier>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{0C291C69-E136-3A43-887B-E1FF8B32C013}</UniqueIdentifier>
+    </Filter>
+  </ItemGroup>
+</Project>

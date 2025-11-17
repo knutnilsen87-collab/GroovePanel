@@ -1,0 +1,63 @@
+# ===== GENERELT =====
+*.log
+*.tmp
+*.bak
+*.cache
+*.zip
+*.7z
+*.rar
+
+# ===== WINDOWS / EDITOR =====
+Thumbs.db
+Desktop.ini
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+.vs/
+.idea/
+.vscode/
+
+# ===== BYGG / CMAKE / VISUAL STUDIO =====
+build/
+build-local/
+build-logs/
+CMakeFiles/
+CMakeCache.txt
+cmake-build-*/
+*.vcxproj
+*.vcxproj.user
+*.sln
+*.pdb
+*.obj
+*.idb
+*.ipdb
+*.iobj
+*.ilk
+*.pch
+*.tlog
+
+# ===== JUCE RELATERT =====
+JUCE_ext_latest/builds/
+JUCE_ext_latest/examples/
+JUCE_ext_latest/extras/
+
+# ===== BINÆRE ARTEFAKTER =====
+*.exe
+*.dll
+*.lib
+*.so
+*.dylib
+*.a
+
+# ===== FBL / AUTOSYSTEM-ARTIFAKTER =====
+fbl_project/logs/
+fbl_project/temp/
+fbl_project/rollback/
+fbl_project/security/signatures/
+
+# ===== BACKUP-SNAPSHOT FILER =====
+*.before_*.txt
+*.bak_*
+*.orig
+

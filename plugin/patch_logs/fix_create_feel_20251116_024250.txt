@@ -1,0 +1,7 @@
+[02:42:50] Starter patch av CreateEditor.cpp og FeelEngine.h
+[02:42:50] Root: F:\Groovepanel\plugin
+[02:42:50] Loggfil: F:\Groovepanel\plugin\patch_logs\fix_create_feel_20251116_024250.txt
+[02:42:51] Backup: F:\Groovepanel\plugin\Source\CreateEditor.cpp -> F:\Groovepanel\plugin\Source\CreateEditor.cpp.bak_20251116_024250
+[02:42:51] Backup: F:\Groovepanel\plugin\Source\FeelEngine.h -> F:\Groovepanel\plugin\Source\FeelEngine.h.bak_20251116_024250
+[02:42:51] Skrev ny CreateEditor.cpp (ren, uten JuceHeader/compat)
+[02:42:52] Patchet FeelEngine.h: erstattet tom #include " med <juce_core/juce_core.h>

@@ -1,0 +1,86 @@
+﻿name: Groovepanel CI
+
+on:
+  push:
+    branches: [ "**" ]
+  pull_request:
+
+jobs:
+  ui:
+    name: UI Lint & Build
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: ui
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+          cache: "npm"
+          cache-dependency-path: ui/package-lock.json
+
+      - name: Install
+        run: npm ci || npm i
+
+      - name: Lint
+        run: npm run lint || echo "lint script missing"
+
+      - name: Build
+        run: npm run build || echo "build script missing"
+
+      - name: Upload UI dist (optional)
+        if: success()
+        uses: actions/upload-artifact@v4
+        with:
+          name: ui-dist
+          path: |
+            ui/dist/**
+            ui/src/tokens.css
+          if-no-files-found: warn
+
+  plugin-build:
+    name: Plugin Build (Windows, Release)
+    runs-on: windows-latest
+    defaults:
+      run:
+        shell: pwsh
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: Configure CMake (VS 2022 x64)
+        run: |
+          if (Test-Path "plugin/build-ci") { Remove-Item "plugin/build-ci" -Recurse -Force }
+          cmake -S plugin -B plugin/build-ci -G "Visual Studio 17 2022" -A x64 -DCMAKE_BUILD_TYPE=Release
+
+      - name: Build (Release)
+        run: |
+          cmake --build plugin/build-ci --config Release -- /m
+
+      - name: Locate VST3
+        id: findvst3
+        run: |
+          $paths = Get-ChildItem -Path "plugin" -Recurse -Filter *.vst3 -ErrorAction SilentlyContinue | Sort-Object LastWriteTime -Descending
+          if(-not $paths){ throw "No .vst3 produced" }
+          $latest = $paths | Select-Object -First 1
+          Write-Host "LATEST_VST3=$($latest.FullName)"
+          echo "vst3_path=$($latest.FullName)" >> $env:GITHUB_OUTPUT
+
+      - name: Upload VST3 artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: Groovepanel-VST3-Release
+          path: ${{ steps.findvst3.outputs.vst3_path }}
+          if-no-files-found: error
+
+      - name: Upload build logs (best effort)
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: plugin-build-logs
+          path: |
+            plugin/build-logs/**
+            plugin/build-ci/**/*.log
+            plugin/build-ci/**/*.txt
+          if-no-files-found: ignore

@@ -1,0 +1,13 @@
+[01:07:37] === Starter DOCKPANELS / TIMELINE reset ===
+[01:07:37] Root:   F:\Groovepanel
+[01:07:37] Plugin: F:\Groovepanel\plugin
+[01:07:37] Tar backup av DockPanelsView-filer...
+[01:07:37] Backup: F:\Groovepanel\plugin\Source\ui\DockPanelsView.h -> F:\Groovepanel\plugin\Source\ui\DockPanelsView.h.bak_20251116_010737
+[01:07:38] Backup: F:\Groovepanel\plugin\Source\ui\DockPanelsView.cpp -> F:\Groovepanel\plugin\Source\ui\DockPanelsView.cpp.bak_20251116_010737
+[01:07:38] Skriver trygg DockPanelsView.h (default-konstruktør, ingen TimelineModel-krav)...
+[01:07:38] Skrev DockPanelsView.h (stub-versjon).
+[01:07:38] Skriver trygg DockPanelsView.cpp (minimal, alt inline i header)...
+[01:07:38] Skrev DockPanelsView.cpp (stub).
+[01:07:38] === DOCKPANELS / TIMELINE reset ferdig. Bygg slik: ===
+[01:07:38] cd F:\Groovepanel\plugin
+[01:07:38] cmake --build --preset msvc-x64 --config Release --target GroovePanelFX_VST3

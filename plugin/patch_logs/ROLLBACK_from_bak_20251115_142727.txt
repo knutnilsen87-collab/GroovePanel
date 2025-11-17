@@ -1,0 +1,47 @@
+[14:27:27] === Starter rollback fra .bak_* filer ===
+[14:27:33] Source-mappe: F:\Groovepanel\plugin\Source
+[14:27:34] Fant 40 backup-filer. Ruller tilbake...
+[14:27:34] Restored 'F:\Groovepanel\plugin\Source\AppProcessor.cpp' fra backup 'AppProcessor.cpp.bak_20251112-073353'.
+[14:27:34] Restored 'F:\Groovepanel\plugin\Source\AppProcessor.cpp' fra backup 'AppProcessor.cpp.bak_20251112-073747'.
+[14:27:34] Restored 'F:\Groovepanel\plugin\Source\AppProcessor.cpp' fra backup 'AppProcessor.cpp.bak_20251112-074022'.
+[14:27:34] Restored 'F:\Groovepanel\plugin\Source\AppProcessor.cpp' fra backup 'AppProcessor.cpp.bak_20251112-074851'.
+[14:27:35] Restored 'F:\Groovepanel\plugin\Source\AppProcessor.cpp' fra backup 'AppProcessor.cpp.bak_20251112-094812'.
+[14:27:35] Restored 'F:\Groovepanel\plugin\Source\AppProcessor.cpp' fra backup 'AppProcessor.cpp.bak_20251112-113553'.
+[14:27:35] Restored 'F:\Groovepanel\plugin\Source\AppProcessor.cpp' fra backup 'AppProcessor.cpp.bak_20251112-113818'.
+[14:27:35] Restored 'F:\Groovepanel\plugin\Source\AppProcessor.cpp' fra backup 'AppProcessor.cpp.bak_20251112-114142'.
+[14:27:35] Restored 'F:\Groovepanel\plugin\Source\AppProcessor.cpp' fra backup 'AppProcessor.cpp.bak_20251112-114207'.
+[14:27:35] Restored 'F:\Groovepanel\plugin\Source\AppProcessor.h' fra backup 'AppProcessor.h.bak_20251112-073353'.
+[14:27:35] Restored 'F:\Groovepanel\plugin\Source\AppProcessor.h' fra backup 'AppProcessor.h.bak_20251112-073747'.
+[14:27:35] Restored 'F:\Groovepanel\plugin\Source\AppProcessor.h' fra backup 'AppProcessor.h.bak_20251112-074022'.
+[14:27:35] Restored 'F:\Groovepanel\plugin\Source\AppProcessor.h' fra backup 'AppProcessor.h.bak_20251112-074851'.
+[14:27:35] Restored 'F:\Groovepanel\plugin\Source\AppProcessor.h' fra backup 'AppProcessor.h.bak_20251112-094812'.
+[14:27:35] Restored 'F:\Groovepanel\plugin\Source\AppProcessor.h' fra backup 'AppProcessor.h.bak_20251112-113553'.
+[14:27:35] Restored 'F:\Groovepanel\plugin\Source\AppProcessor.h' fra backup 'AppProcessor.h.bak_20251112-113818'.
+[14:27:35] Restored 'F:\Groovepanel\plugin\Source\AppProcessor.h' fra backup 'AppProcessor.h.bak_20251112-114142'.
+[14:27:35] Restored 'F:\Groovepanel\plugin\Source\AppProcessor.h' fra backup 'AppProcessor.h.bak_20251112-114207'.
+[14:27:35] Restored 'F:\Groovepanel\plugin\Source\CreateEditor.cpp' fra backup 'CreateEditor.cpp.bak_20251112-073353'.
+[14:27:35] Restored 'F:\Groovepanel\plugin\Source\CreateEditor.cpp' fra backup 'CreateEditor.cpp.bak_20251112-073747'.
+[14:27:35] Restored 'F:\Groovepanel\plugin\Source\CreateEditor.cpp' fra backup 'CreateEditor.cpp.bak_20251112-074022'.
+[14:27:35] Restored 'F:\Groovepanel\plugin\Source\CreateEditor.cpp' fra backup 'CreateEditor.cpp.bak_20251112-074851'.
+[14:27:36] Restored 'F:\Groovepanel\plugin\Source\CreateEditor.cpp' fra backup 'CreateEditor.cpp.bak_20251112-113553'.
+[14:27:36] Restored 'F:\Groovepanel\plugin\Source\CreateEditor.cpp' fra backup 'CreateEditor.cpp.bak_20251112-113818'.
+[14:27:36] Restored 'F:\Groovepanel\plugin\Source\CreateEditor.cpp' fra backup 'CreateEditor.cpp.bak_20251112-114142'.
+[14:27:36] Restored 'F:\Groovepanel\plugin\Source\CreateEditor.cpp' fra backup 'CreateEditor.cpp.bak_20251112-114207'.
+[14:27:36] Restored 'F:\Groovepanel\plugin\Source\FeelEngine.cpp' fra backup 'FeelEngine.cpp.bak_20251112-073353'.
+[14:27:36] Restored 'F:\Groovepanel\plugin\Source\FeelEngine.cpp' fra backup 'FeelEngine.cpp.bak_20251112-073747'.
+[14:27:36] Restored 'F:\Groovepanel\plugin\Source\FeelEngine.cpp' fra backup 'FeelEngine.cpp.bak_20251112-074022'.
+[14:27:36] Restored 'F:\Groovepanel\plugin\Source\FeelEngine.cpp' fra backup 'FeelEngine.cpp.bak_20251112-074851'.
+[14:27:36] Restored 'F:\Groovepanel\plugin\Source\FeelEngine.cpp' fra backup 'FeelEngine.cpp.bak_20251112-113553'.
+[14:27:36] Restored 'F:\Groovepanel\plugin\Source\FeelEngine.cpp' fra backup 'FeelEngine.cpp.bak_20251112-113818'.
+[14:27:36] Restored 'F:\Groovepanel\plugin\Source\FeelEngine.cpp' fra backup 'FeelEngine.cpp.bak_20251112-114142'.
+[14:27:36] Restored 'F:\Groovepanel\plugin\Source\FeelEngine.cpp' fra backup 'FeelEngine.cpp.bak_20251112-114207'.
+[14:27:36] Restored 'F:\Groovepanel\plugin\Source\FeelEngine.h' fra backup 'FeelEngine.h.bak_20251112-074022'.
+[14:27:36] Restored 'F:\Groovepanel\plugin\Source\FeelEngine.h' fra backup 'FeelEngine.h.bak_20251112-074851'.
+[14:27:36] Restored 'F:\Groovepanel\plugin\Source\FeelEngine.h' fra backup 'FeelEngine.h.bak_20251112-113553'.
+[14:27:37] Restored 'F:\Groovepanel\plugin\Source\FeelEngine.h' fra backup 'FeelEngine.h.bak_20251112-113818'.
+[14:27:37] Restored 'F:\Groovepanel\plugin\Source\FeelEngine.h' fra backup 'FeelEngine.h.bak_20251112-114142'.
+[14:27:37] Restored 'F:\Groovepanel\plugin\Source\FeelEngine.h' fra backup 'FeelEngine.h.bak_20251112-114207'.
+[14:27:37] Ferdig med rollback. Totalt restoret filer: 40
+[14:27:37] Starter rebuild av GroovePanelFX_VST3...
+[14:27:37] Kommando: cmake --build --preset msvc-x64 --config Release --target GroovePanelFX_VST3
+[14:27:47] Build-kommando fullført (sjekk MSBuild-output over for evt. errors).

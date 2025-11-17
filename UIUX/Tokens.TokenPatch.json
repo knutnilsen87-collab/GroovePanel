@@ -1,0 +1,62 @@
+{
+  "$schema": "https://tokens.studio/schemas/1.0.0",
+  "meta": {
+    "name": "EchoGroove Tokens",
+    "version": "1.0.0",
+    "timestamp": "2025-11-11T13:02:24.082496Z"
+  },
+  "color": {
+    "primary": {
+      "value": "#FF6A1A",
+      "type": "color"
+    },
+    "secondary": {
+      "value": "#B100FF",
+      "type": "color"
+    },
+    "accent.wave": {
+      "value": "#C845F5",
+      "type": "color"
+    },
+    "bg.base": {
+      "value": "#0B061A",
+      "type": "color"
+    },
+    "bg.panel.start": {
+      "value": "#2D0B42",
+      "type": "color"
+    },
+    "bg.panel.end": {
+      "value": "#19072E",
+      "type": "color"
+    },
+    "text.primary": {
+      "value": "#F5F5F5",
+      "type": "color"
+    },
+    "text.muted": {
+      "value": "#A6A3B0",
+      "type": "color"
+    }
+  },
+  "radius": {
+    "md": {
+      "value": "12px",
+      "type": "borderRadius"
+    },
+    "lg": {
+      "value": "16px",
+      "type": "borderRadius"
+    }
+  },
+  "motion": {
+    "duration.fast": {
+      "value": "150ms",
+      "type": "duration"
+    },
+    "duration.normal": {
+      "value": "300ms",
+      "type": "duration"
+    }
+  }
+}

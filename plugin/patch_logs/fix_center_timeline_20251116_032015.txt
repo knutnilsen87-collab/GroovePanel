@@ -1,0 +1,8 @@
+[03:20:15] Root: F:\Groovepanel\plugin
+[03:20:15] Loggfil: F:\Groovepanel\plugin\patch_logs\fix_center_timeline_20251116_032015.txt
+[03:20:15] Fant CenterTimelineComponent.h
+[03:20:16] ✔ Skrev CenterTimelineComponent.cpp på nytt
+[03:20:16] Kjører CMake configure...
+[03:20:30] CMake exit code: 0
+[03:20:30] Kjører build...
+[03:20:44] Build exit code: 1

@@ -1,0 +1,12 @@
+[14:09:48] === PATCH GROOVE PANEL — FULL MIDI ENGINE, TIMELINE, PREVIEW, DRAG&DROP ===
+[14:09:49] Backup: F:\Groovepanel\plugin\Source\AppEditor.cpp
+[14:09:49] Backup: F:\Groovepanel\plugin\Source\AppProcessor.cpp
+[14:09:49] Backup: F:\Groovepanel\plugin\Source\ui\TimelineModel.h
+[14:09:50] Backup: F:\Groovepanel\plugin\Source\ui\TimelineModel.cpp
+[14:09:50] PATCH TimelineModel.h
+[14:09:51] PATCH AppProcessor.cpp – live preview engine
+[14:09:52] PATCH AppEditor.cpp – add new progression, bass, melody
+[14:09:52] === PATCH COMPLETE ===
+[14:09:52] Kjør bygg:
+[14:09:52] cd F:\Groovepanel\plugin\plugin
+[14:09:52] cmake --build --preset msvc-x64 --config Release --target GroovePanelFX_VST3

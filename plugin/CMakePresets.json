@@ -1,0 +1,46 @@
+﻿{
+  "version": 3,
+  "configurePresets": [
+    {
+      "name": "vs2022-x64",
+      "generator": "Visual Studio 17 2022",
+      "architecture": { "value": "x64" },
+      "binaryDir": "${sourceDir}/build-vs2022-x64",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "RelWithDebInfo",
+        "CMAKE_CXX_STANDARD": "17",
+        "JUCE_DIR": "C:/dev/harmonia-dual/build/_deps/juce-src"
+      }
+    },
+    {
+      "name": "msvc-x64",
+      "generator": "Visual Studio 17 2022",
+      "architecture": { "value": "x64" },
+      "binaryDir": "${sourceDir}/build-vs2022-x64",
+      "cacheVariables": {
+        "CMAKE_BUILD_TYPE": "RelWithDebInfo",
+        "CMAKE_CXX_STANDARD": "17",
+        "JUCE_DIR": "C:/dev/harmonia-dual/build/_deps/juce-src"
+      }
+    }
+  ],
+  "buildPresets": [
+    {
+      "name": "build",
+      "configurePreset": "vs2022-x64",
+      "targets": [ "GroovePanel", "GroovePanelFX", "groove_bench" ]
+    },
+    {
+      "name": "msvc-x64",
+      "configurePreset": "msvc-x64",
+      "targets": [ "GroovePanel", "GroovePanelFX", "groove_bench" ]
+    }
+  ]
+}
+
+
+
+
+
+
+

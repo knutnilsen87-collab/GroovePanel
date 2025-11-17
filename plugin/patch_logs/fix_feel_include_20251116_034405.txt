@@ -1,0 +1,8 @@
+[03:44:05] === Starter fix for FeelEngine.h include ===
+[03:44:06] Root: F:\Groovepanel\plugin
+[03:44:06] Header: F:\Groovepanel\plugin\Source\FeelEngine.h
+[03:44:06] Backup laget: F:\Groovepanel\plugin\Source\FeelEngine.h.bak_20251116_034405
+[03:44:06] Fant ingen tom/ugyldig #include-linje – ingen endring gjort i FeelEngine.h
+[03:44:06] Kjører: cmake --build --preset msvc-x64 --config Release --target GroovePanelFX_VST3
+[03:44:11] Build exit code: 1
+[03:44:11] ❌ BUILD FEILET med kode 1

@@ -1,0 +1,2 @@
+id,title,component,priority,acceptance_criteria,linked_kpi,effort,owner,labels,tests,rollback
+EG-001,Groove Extractor (Audio→Groove),GrooveEngine,P1,"Given a 4–16 bar drum loop, when dropped, a groove template is created (≥32 points/bar) and applies to lanes; CPU <3%.",Timing error p95 <5ms; CPU p95 <3%,8,DSP,"ai,groove,audio",Unit/Integration/Perf,Fallback to straight groove

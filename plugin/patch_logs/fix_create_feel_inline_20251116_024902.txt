@@ -1,0 +1,13 @@
+[02:49:02] === Starter inline-patch av CreateEditor.cpp og FeelEngine.h ===
+[02:49:02] Root: F:\Groovepanel\plugin
+[02:49:02] Loggfil: F:\Groovepanel\plugin\patch_logs\fix_create_feel_inline_20251116_024902.txt
+[02:49:03] Backup: F:\Groovepanel\plugin\Source\CreateEditor.cpp -> F:\Groovepanel\plugin\Source\CreateEditor.cpp.bak_20251116_024902
+[02:49:03] Backup: F:\Groovepanel\plugin\Source\FeelEngine.h -> F:\Groovepanel\plugin\Source\FeelEngine.h.bak_20251116_024902
+[02:49:03] Skriver ny CreateEditor.cpp (ren, uten JuceHeader/compat)...
+[02:49:03] CreateEditor.cpp skrevet.
+[02:49:04] Patcher FeelEngine.h...
+[02:49:04] Fant ingen tom #include \
+[02:49:04] Kjører: cmake --preset msvc-x64
+[02:49:16] cmake configure OK.
+[02:49:16] Kjører build: cmake --build --preset msvc-x64 --config Release --target GroovePanelFX_VST3
+[02:49:22] BUILD FEILET med kode 1

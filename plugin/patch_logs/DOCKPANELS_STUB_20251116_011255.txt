@@ -1,0 +1,12 @@
+[01:12:55] === Starter DockPanelsView STUB-patch ===
+[01:12:56] Root:   F:\Groovepanel
+[01:12:56] Plugin: F:\Groovepanel\plugin
+[01:12:56] SrcUi:  F:\Groovepanel\plugin\Source\ui
+[01:12:57] Logg:   F:\Groovepanel\plugin\patch_logs\DOCKPANELS_STUB_20251116_011255.txt
+[01:12:57] Backup: F:\Groovepanel\plugin\Source\ui\DockPanelsView.h -> F:\Groovepanel\plugin\Source\ui\DockPanelsView.h.bak_20251116_011255
+[01:12:57] Backup: F:\Groovepanel\plugin\Source\ui\DockPanelsView.cpp -> F:\Groovepanel\plugin\Source\ui\DockPanelsView.cpp.bak_20251116_011255
+[01:12:57] Skriver ny DockPanelsView.h (stub)...
+[01:12:57] Skriver ny DockPanelsView.cpp (stub)...
+[01:12:58] === Patch ferdig. Bygg plugin på nytt: ===
+[01:12:58] cd F:\Groovepanel\plugin
+[01:12:58] cmake --build --preset msvc-x64 --config Release --target GroovePanelFX_VST3

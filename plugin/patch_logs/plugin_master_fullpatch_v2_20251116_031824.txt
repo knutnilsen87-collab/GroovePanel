@@ -1,0 +1,14 @@
+[03:18:25] Starter Full-Auto Plugin Patch v2
+[03:18:25] Root-folder: F:\Groovepanel\plugin
+[03:18:25] Logg: F:\Groovepanel\plugin\patch_logs\plugin_master_fullpatch_v2_20251116_031824.txt
+[03:18:26] Backup: F:\Groovepanel\plugin\Source\ui\DockPanelsView.h.bak_20251116_031824
+[03:18:26] Backup: F:\Groovepanel\plugin\Source\ui\DockPanelsView.cpp.bak_20251116_031824
+[03:18:26] Backup: F:\Groovepanel\plugin\Source\CreateEditor.cpp.bak_20251116_031824
+[03:18:27] Backup: F:\Groovepanel\plugin\Source\FeelEngine.h.bak_20251116_031824
+[03:18:27] Re-created DockPanelsView.*
+[03:18:28] Rebuilt CreateEditor.cpp
+[03:18:28] Cleaned FeelEngine.h
+[03:18:28] Backup: F:\Groovepanel\plugin\CMakeLists.txt.bak_20251116_031824
+[03:18:29] Wrote repaired CMakeLists.txt
+[03:18:29] Running cmake --preset msvc-x64...
+[03:18:42] ❌ CMake configure feilet med kode 1

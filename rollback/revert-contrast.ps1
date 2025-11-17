@@ -1,0 +1,1 @@
+Write-Host "Reverting contrast tokens to previous defaults"

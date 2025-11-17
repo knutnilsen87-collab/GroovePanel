@@ -1,0 +1,13 @@
+{ "name": "melodic_modal_interchange", "bpm": 124,
+  "notes": [
+    {"pitch":48,"startBeats":0,"durBeats":4,"velocity":82},
+    {"pitch":52,"startBeats":0,"durBeats":4,"velocity":80},
+    {"pitch":55,"startBeats":0,"durBeats":4,"velocity":78},
+    {"pitch":57,"startBeats":4,"durBeats":4,"velocity":82},
+    {"pitch":60,"startBeats":4,"durBeats":4,"velocity":80},
+    {"pitch":64,"startBeats":4,"durBeats":4,"velocity":78},
+    {"pitch":36,"startBeats":0,"durBeats":0.5,"velocity":110},
+    {"pitch":36,"startBeats":2,"durBeats":0.5,"velocity":110}
+  ],
+  "hints": { "borrow_from": "bVI → bVII over i" }
+}

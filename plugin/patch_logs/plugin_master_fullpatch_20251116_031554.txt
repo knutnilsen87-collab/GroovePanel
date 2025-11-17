@@ -1,0 +1,16 @@
+[03:15:54] === START Plugin Master full patch ===
+[03:15:55] Root: F:\Groovepanel\plugin
+[03:15:55] Loggfil: F:\Groovepanel\plugin\patch_logs\plugin_master_fullpatch_20251116_031554.txt
+[03:15:55] Backup: F:\Groovepanel\plugin\Source\ui\DockPanelsView.h -> F:\Groovepanel\plugin\Source\ui\DockPanelsView.h.bak_20251116_031554
+[03:15:56] Backup: F:\Groovepanel\plugin\Source\ui\DockPanelsView.cpp -> F:\Groovepanel\plugin\Source\ui\DockPanelsView.cpp.bak_20251116_031554
+[03:15:56] Backup: F:\Groovepanel\plugin\Source\CreateEditor.cpp -> F:\Groovepanel\plugin\Source\CreateEditor.cpp.bak_20251116_031554
+[03:15:56] Backup: F:\Groovepanel\plugin\Source\FeelEngine.h -> F:\Groovepanel\plugin\Source\FeelEngine.h.bak_20251116_031554
+[03:15:57] Skrev ny DockPanelsView.h
+[03:15:57] Skrev ny DockPanelsView.cpp
+[03:15:57] Skrev ny CreateEditor.cpp
+[03:15:58] Renset FeelEngine.h (fjernet tom #include).
+[03:15:58] Kjører: cmake --preset msvc-x64
+[03:16:11] cmake configure OK.
+[03:16:11] Kjører build: cmake --build --preset msvc-x64 --config Release --target GroovePanelFX_VST3
+[03:16:22] BUILD FEILET med kode 1
+[03:16:22] === SLUTT Plugin Master full patch ===

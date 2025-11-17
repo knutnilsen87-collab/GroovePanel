@@ -1,0 +1,8 @@
+[01:50:25] Starter FIX for DockPanelsView (FINAL PASS).
+[01:50:26] Backup: F:\Groovepanel\plugin\CMakeLists.txt.bak_20251116_015025
+[01:50:26] Injisert DockPanelsView.* i add_library(GroovePanelFX).
+[01:50:26] CMakeLists oppdatert. Kjører re-config...
+[01:50:40] Configure exitcode: 0
+[01:50:40] Kjører build...
+[01:50:47] Build exitcode: 1
+[01:50:47] FERDIG. Logg: F:\Groovepanel\plugin\patch_logs\FINAL_DOCKPANELS_FIX_20251116_015025.txt

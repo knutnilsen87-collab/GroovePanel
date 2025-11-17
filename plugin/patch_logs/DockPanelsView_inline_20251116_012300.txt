@@ -1,0 +1,9 @@
+[2025-11-16 01:23:00] Starter *inline* patch av DockPanelsView.* i F:\Groovepanel\plugin\Source\ui
+[2025-11-16 01:23:01] Backup av DockPanelsView.h -> F:\Groovepanel\plugin\Source\ui\DockPanelsView.h.bak_20251116_012300
+[2025-11-16 01:23:01] Backup av DockPanelsView.cpp -> F:\Groovepanel\plugin\Source\ui\DockPanelsView.cpp.bak_20251116_012300
+[2025-11-16 01:23:01] Skriver DockPanelsView.h -> F:\Groovepanel\plugin\Source\ui\DockPanelsView.h
+[2025-11-16 01:23:02] Skriver DockPanelsView.cpp -> F:\Groovepanel\plugin\Source\ui\DockPanelsView.cpp
+[2025-11-16 01:23:02] Ferdig med å skrive DockPanelsView-filer.
+[2025-11-16 01:23:02] Starter build: GroovePanelFX_VST3 (Release, preset msvc-x64)
+[2025-11-16 01:23:02] Kommando: cmake --build --preset msvc-x64 --config Release --target GroovePanelFX_VST3
+[2025-11-16 01:23:09] Build feilet med kode 1. Sjekk output i konsoll + logg.

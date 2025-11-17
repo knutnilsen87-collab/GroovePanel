@@ -1,0 +1,1 @@
+F:\Groovepanel\plugin\build-vs2022-x64\GroovePanelFX_rc_lib.dir\Release\GroovePanelFX_rc_lib.lib

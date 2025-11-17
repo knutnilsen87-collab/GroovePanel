@@ -1,0 +1,23 @@
+[15:17:52] === Starter TIMELINE HARD RESET ===
+[15:17:57] Root:   F:\Groovepanel
+[15:17:58] Plugin: F:\Groovepanel\plugin
+[15:17:58] Logg:   F:\Groovepanel\plugin\patch_logs\TIMELINE_HARD_RESET_20251115_151752.txt
+[15:17:58] Tar backup av relevante filer...
+[15:17:58] Backup: F:\Groovepanel\plugin\Source\AppEditor.h -> F:\Groovepanel\plugin\Source\AppEditor.h.bak_20251115_151752
+[15:17:58] Backup: F:\Groovepanel\plugin\Source\AppEditor.cpp -> F:\Groovepanel\plugin\Source\AppEditor.cpp.bak_20251115_151752
+[15:17:58] Backup: F:\Groovepanel\plugin\Source\ui\TimelineModel.h -> F:\Groovepanel\plugin\Source\ui\TimelineModel.h.bak_20251115_151752
+[15:17:59] Backup: F:\Groovepanel\plugin\Source\ui\CenterTimelineComponent.h -> F:\Groovepanel\plugin\Source\ui\CenterTimelineComponent.h.bak_20251115_151752
+[15:17:59] Backup: F:\Groovepanel\plugin\Source\TimelineMidiRenderer.cpp -> F:\Groovepanel\plugin\Source\TimelineMidiRenderer.cpp.bak_20251115_151752
+[15:17:59] Skriver trygg AppEditor.h (uten avansert timeline)...
+[15:17:59] Skrev AppEditor.h (trygg versjon).
+[15:17:59] Skriver trygg AppEditor.cpp (uten TimelineClip / renderTimelineToMidiBuffer / applyNewProgression osv.)...
+[15:17:59] Skrev AppEditor.cpp (trygg versjon).
+[15:17:59] Skriver trygg TimelineModel.h (enkel struct + modell, ingen dupliserte definisjoner)...
+[15:17:59] Skrev TimelineModel.h (trygg, enkel versjon).
+[15:17:59] Skriver trygg CenterTimelineComponent.h (ren visuell grid, ingen TimelineClip-bruk)...
+[15:17:59] Skrev CenterTimelineComponent.h (trygg stub).
+[15:17:59] Skriver trygg TimelineMidiRenderer.cpp (tom stub – ingen bruk av TimelineClip / Lane)...
+[15:17:59] Skrev TimelineMidiRenderer.cpp (stub).
+[15:17:59] === TIMELINE HARD RESET ferdig. Bygg prosjektet på nytt: ===
+[15:17:59] cd F:\Groovepanel\plugin
+[15:17:59] cmake --build --preset msvc-x64 --config Release --target GroovePanelFX_VST3

@@ -1,0 +1,14 @@
+[01:46:29] Starter build i F:\Groovepanel\plugin
+MSBuild version 17.14.23+b0019275e for .NET Framework
+
+  Checking File Globs
+  GroovePanelFX_rc_lib.vcxproj -> F:\Groovepanel\plugin\build-vs2022-x64\GroovePanelFX_rc_lib.dir\Release\GroovePanelFX_rc_lib.lib
+  AppEditor.cpp
+  EditorFactory.cpp
+  Generating Code...
+  GroovePanelFX.vcxproj -> F:\Groovepanel\plugin\build-vs2022-x64\GroovePanelFX_artefacts\Release\Groove Panel_SharedCode.lib
+  GroovePanelFX_vst3_helper.vcxproj -> F:\Groovepanel\plugin\build-vs2022-x64\Release\GroovePanelFX_vst3_helper.exe
+     Creating library F:/Groovepanel/plugin/build-vs2022-x64/GroovePanelFX_artefacts/Release/VST3/Groove Panel.lib and object F:/Groovepanel/plugin/build-vs2022-x64/GroovePanelFX_artefacts/Release/VST3/Groove Panel.exp
+Groove Panel_SharedCode.lib(AppEditor.obj) : error LNK2019: unresolved external symbol "public: __cdecl DockPanelsView::DockPanelsView(void)" (??0DockPanelsView@@QEAA@XZ) referenced in function "public: __cdecl AppEditor::AppEditor(class AppProcessor &)" (??0AppEditor@@QEAA@AEAVAppProcessor@@@Z) [F:\Groovepanel\plugin\build-vs2022-x64\GroovePanelFX_VST3.vcxproj]
+Groove Panel_SharedCode.lib(AppEditor.obj) : error LNK2019: unresolved external symbol "public: virtual __cdecl DockPanelsView::~DockPanelsView(void)" (??1DockPanelsView@@UEAA@XZ) referenced in function "int `public: __cdecl AppEditor::AppEditor(class AppProcessor &)'::`1'::dtor$3" (?dtor$3@?0???0AppEditor@@QEAA@AEAVAppProcessor@@@Z@4HA) [F:\Groovepanel\plugin\build-vs2022-x64\GroovePanelFX_VST3.vcxproj]
+F:\Groovepanel\plugin\build-vs2022-x64\GroovePanelFX_artefacts\Release\VST3\Groove Panel.vst3\Contents\x86_64-win\Groove Panel.vst3 : fatal error LNK1120: 2 unresolved externals [F:\Groovepanel\plugin\build-vs2022-x64\GroovePanelFX_VST3.vcxproj]

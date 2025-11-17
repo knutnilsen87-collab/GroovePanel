@@ -1,0 +1,10 @@
+service: groove-panel-poc
+slo:
+  latency_audio_callback_ms_p95: 2.0
+  cpu_percent_p95: 3.0
+  jitter_ms_p95: 1.5
+quality_gates:
+  rt_allocations: 0
+  hard_crashes_10h: 0
+telemetry:
+  mode: local-only
